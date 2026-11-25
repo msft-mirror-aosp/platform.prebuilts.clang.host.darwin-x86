@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <remote name="aosp" fetch="https://android.googlesource.com/" review="https://android.googlesource.com/" />
+  <remote name="aospsuperproject" fetch="https://android.googlesource.com/" review="https://android.googlesource.com/" revision="ndk-kokoro-main" />
+  <default revision="master" remote="aosp" sync-j="4" />
+  <superproject name="platform/superproject" remote="aospsuperproject" />
+  <project path="external/python/cpython3" name="platform/external/python/cpython3" revision="980509c8e29ab4b7e01492e95697debaa4a20bca" />
+  <project path="prebuilts/python/darwin-x86" name="platform/prebuilts/python/darwin-x86" revision="e143272fee90a385eff704058e9e770571a0e44d" />
+  <project path="toolchain/ndk-kokoro" name="toolchain/ndk-kokoro" revision="cf75ff528aaa7adce71c101579ce5bac8dfb7d81" />
+</manifest>
