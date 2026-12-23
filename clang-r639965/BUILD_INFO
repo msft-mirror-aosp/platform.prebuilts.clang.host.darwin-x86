@@ -1,21 +1,21 @@
 {
     "attempt_id": 1,
     "best_target_priority": 1,
-    "bid": "17033917",
+    "bid": "17318853",
     "branch": "git_llvm-r639965-release",
     "branch_priority": 1,
     "build_configs": {},
     "build_type": "submitted",
-    "device_dir": "/buildbot/src/googleplex-android/llvm-r639965-release",
+    "device_dir": "/Volumes/BuildWork/src/googleplex-android/llvm-r639965-release",
     "docker_image": "us-docker.pkg.dev/android-build-fleet-docker/android-build-docker/buildbot-docker-image@sha256:ccae7f0a4e530991bbed5bae4d83932841f4f165f6ba4e723e801620b0c2762a",
     "enable_docker": false,
     "git-pull": null,
     "git-server": "https://googleplex-android.googlesource.com",
-    "hostname": "wphb41.hot.corp.google.com",
+    "hostname": "wphb28.hot.corp.google.com",
     "inc-build": false,
     "java-version": "",
     "last_logfile": null,
-    "out_dir": "/buildbot/src/googleplex-android/llvm-r639965-release/out",
+    "out_dir": "/Volumes/BuildWork/src/googleplex-android/llvm-r639965-release/out",
     "parsed_manifest": {
         "manifestServer": {},
         "parsedDefault": {
@@ -43,7 +43,7 @@
                     "name": "goog",
                     "review": "https://googleplex-android.googlesource.com/"
                 },
-                "revision": "11dec1bed4213d356a43889d281eb7a9f6df3dbb",
+                "revision": "ace8c3c3dd477a93be64b89f722db28aeb81c9a0",
                 "upstream": "llvm-r639965-release"
             },
             {
@@ -149,7 +149,7 @@
                     "name": "goog",
                     "review": "https://googleplex-android.googlesource.com/"
                 },
-                "revision": "2ac40160e3246d7cb49a7616688c7e39b13b764d",
+                "revision": "b23d24a7ab3635aa25fe129a65cda58df6082e8e",
                 "upstream": "llvm-r639965-release"
             },
             {
@@ -386,7 +386,7 @@
                     "name": "goog",
                     "review": "https://googleplex-android.googlesource.com/"
                 },
-                "revision": "a0de3c87742a201c611b268af2534a640988d2d0",
+                "revision": "873f8b442940a58a9bb29a13a806e2eb83de712f",
                 "upstream": "llvm-r639965-release"
             },
             {
@@ -453,7 +453,7 @@
             },
             {
                 "name": "platform/manifest",
-                "revision": "748beea543818bf92d6eb5e4c397c4c7340a8dfb"
+                "revision": "2619121c9ab8d4855f1d976cd6da94d900f9434c"
             }
         ],
         "remote": [
@@ -477,10 +477,10 @@
         "platform/external/swig": "84d3e7d2b4be6b6a95bf29f15600f6a22ed234a0",
         "platform/external/toolchain-utils": "9a19ea6a4995dfeabad1b5f758aacbff5f872622",
         "platform/external/zstd": "9bf89edb5a03f81692e452b1723204eb1b8d38f5",
-        "platform/manifest": "748beea543818bf92d6eb5e4c397c4c7340a8dfb",
-        "platform/prebuilts/build-tools": "2ac40160e3246d7cb49a7616688c7e39b13b764d",
+        "platform/manifest": "2619121c9ab8d4855f1d976cd6da94d900f9434c",
+        "platform/prebuilts/build-tools": "b23d24a7ab3635aa25fe129a65cda58df6082e8e",
         "platform/prebuilts/clang/host/darwin-x86": "0d224c7e24a75d61498f18539cb3bf49593254f2",
-        "platform/prebuilts/clang/host/linux-arm64": "a0de3c87742a201c611b268af2534a640988d2d0",
+        "platform/prebuilts/clang/host/linux-arm64": "873f8b442940a58a9bb29a13a806e2eb83de712f",
         "platform/prebuilts/clang/host/linux-x86": "7daac48b505331bd036ccb36f84fafb418f3b5ec",
         "platform/prebuilts/clang/host/windows-x86": "c8c4f5ccd11764136b5165e8cda2fd0c3afad489",
         "platform/prebuilts/cmake/darwin-x86": "10c407d8817d5778454bb8bb24f1219d7c723b6c",
@@ -503,7 +503,7 @@
         "platform/vendor/unbundled_google/tools/gemini-utils": "5868527d5bce088a36859cadf35be26f32b56533",
         "toolchain/common": "0bce8b062126242872e9f3fc66760d3f76773c49",
         "toolchain/llvm-project": "33d08a730a5118d7de26914a36f6eb56f5d957b8",
-        "toolchain/llvm_android": "11dec1bed4213d356a43889d281eb7a9f6df3dbb",
+        "toolchain/llvm_android": "ace8c3c3dd477a93be64b89f722db28aeb81c9a0",
         "toolchain/prebuilts/ndk/releases": "0a457510088abc4c5706f87d72e50814402dde87",
         "toolchain/xz": "344ec8838064682d8803fa483bee7e4455cbddac",
         "trusty/external/musl": "253b4013340231f5347a500bddaaefbe70e1b2fe"
@@ -513,37 +513,36 @@
     "repo_manifest_file": "default.xml",
     "reset_image_build": false,
     "src_ctrl": "repo",
-    "sync_finish_time": 1795583033.2402089,
-    "sync_start_time": 1795582914.8034701,
+    "sync_finish_time": 1798005853.62482,
+    "sync_start_time": 1798005623.447417,
     "sync_succeed": 1,
     "target": {
         "apiary_target": "llvm_darwin_mac",
         "dir_list": [
-            "clang-17033917-darwin-x86.tar.xz",
+            "applied.prop",
             "build_info.json",
             "build_times.txt",
-            "applied.prop",
-            "multiple.intoto.jsonl",
-            "clang-17033917-darwin-x86-builders.tar.xz",
-            "repo.prop",
-            "manifest_17033917.xml",
-            "logs/init_build_config.textproto",
-            "logs/execute_build_config.textproto",
+            "clang-17318853-darwin-x86-builders.tar.xz",
+            "clang-17318853-darwin-x86.tar.xz",
             "logs/STARTED",
-            "logs/execute_build_result.textproto",
-            "logs/git_thread.log",
-            "logs/resource_utilization_error",
+            "logs/SUCCEEDED",
+            "logs/build.log",
             "logs/build_tee_error.log",
             "logs/buildbot_trace.trace",
-            "logs/SUCCEEDED",
-            "logs/git_metrics.textproto",
+            "logs/execute_build_config.textproto",
+            "logs/execute_build_result.textproto",
             "logs/git.log",
-            "logs/build.log",
-            "logs/resource_utilization/disk_usage.log",
+            "logs/git_metrics.textproto",
+            "logs/git_thread.log",
             "logs/resource_utilization/disk_usage.json",
+            "logs/resource_utilization/disk_usage.log",
+            "logs/resource_utilization_error",
+            "manifest_17318853.xml",
+            "multiple.intoto.jsonl",
+            "repo.prop",
             "BUILD_INFO"
         ],
-        "dist-dir": "/buildbot/dist_dirs/git_llvm-r639965-release-mac_arm64-llvm_darwin_mac/17033917",
+        "dist-dir": "/Volumes/BuildWork/dist_dirs/git_llvm-r639965-release-mac_arm64-llvm_darwin_mac/17318853-1",
         "name": "llvm_darwin_mac",
         "rules": [
             [
@@ -553,9 +552,9 @@
                 false
             ]
         ],
-        "storage_path": "/bigstore/android-build/builds/git_llvm-r639965-release-mac_arm64-llvm_darwin_mac/17033917/a8fe04c5c10ca04f34fa5d23031ab089aa64d8f2c17b75d31b28fda5305a37b7/1",
-        "target_finish_time": 1795591057.003867,
-        "target_start_time": 1795583111.6317031,
+        "storage_path": "/bigstore/android-build-release-mac/builds/git_llvm-r639965-release-mac_arm64-llvm_darwin_mac/17318853/130984d53ce4e0590eace3dcf962ab1cf0087d81c331aedacd2a363015e5445e/1",
+        "target_finish_time": 1798013227.059989,
+        "target_start_time": 1798005855.305577,
         "target_status": 1
     },
     "trident_usage": {
@@ -564,97 +563,10 @@
     },
     "use_goma": false,
     "worknode": {
-        "containerId": "L34700030236654718",
-        "creationTimeMillis": "1795582787943",
-        "currentAttempt": {
-            "attemptId": "1WgqFA+3vSQHrRq1kyChLQ==",
-            "progressMessages": [
-                {
-                    "displayMessage": "Build 17033917 for node L34700030236654718:N16900031363791137 has been inserted",
-                    "messageString": "Build 17033917 for node L34700030236654718:N16900031363791137 has been inserted",
-                    "timeMillis": "1795582909407"
-                },
-                {
-                    "displayMessage": "Build 17033917 for node L34700030236654718:N16900031363791137 has been popped",
-                    "messageString": "Build 17033917 for node L34700030236654718:N16900031363791137 has been popped",
-                    "timeMillis": "1795582909953"
-                },
-                {
-                    "displayMessage": "Build 17033917 for node L34700030236654718:N16900031363791137 has been popped",
-                    "messageString": "Build 17033917 for node L34700030236654718:N16900031363791137 has been popped",
-                    "timeMillis": "1795582913162"
-                }
-            ],
-            "startTimeMillis": "1795582904478"
-        },
-        "heartbeatTimeMillis": "1200000",
-        "id": "L34700030236654718:N16900031363791137",
-        "inputEdges": [
-            {
-                "neighborId": "L34700030236654718:N08100031363791134"
-            }
-        ],
-        "isFinal": false,
-        "lastUpdatedMillis": "1795582913183",
-        "nodeClass": "postsubmit",
+        "id": "L16500030257877916:N77500031472367137",
         "retryStatus": {
-            "maximumRetries": 4,
             "retryCount": 0
         },
-        "revision": "wIrWrotoyqEjIe4y61Nm1g==",
-        "status": "scheduled",
-        "statusHistory": [
-            {
-                "status": "CREATED",
-                "timestampMillis": "1795582787943"
-            },
-            {
-                "status": "PENDING",
-                "timestampMillis": "1795582904238"
-            },
-            {
-                "status": "SCHEDULED",
-                "timestampMillis": "1795582904478"
-            }
-        ],
-        "workExecutorType": "submittedBuild",
-        "workParameters": {
-            "submittedBuild": {
-                "branch": "git_llvm-r639965-release",
-                "branchConfig": {
-                    "sloTier": "BEST_EFFORT"
-                },
-                "buildId": "17033917",
-                "gerritPollerTimestamp": "1795582701481",
-                "manuallyTriggered": false,
-                "syncTimeoutSecond": 5400,
-                "target": {
-                    "buildCommand": [
-                        "DIST_DIR=%dist_dir% OUT_DIR=out BUILD_NAME=%bid% prebuilts/python/darwin-x86/bin/python3 toolchain/llvm_android/dispatch.py git_main-llvm-toolchain llvm_darwin_mac"
-                    ],
-                    "buildPlatform": "mac_arm64",
-                    "disabled": false,
-                    "enableReleaseBuildChaining": false,
-                    "flashstation": {
-                        "enabled": true
-                    },
-                    "incrementalBuild": false,
-                    "launchcontrolName": "llvm_darwin_mac",
-                    "name": "llvm_darwin_mac",
-                    "platformVersion": "15",
-                    "priority": "LOW",
-                    "product": "darwin",
-                    "provenanceInfo": {
-                        "bbcpDepotContextCl": 1025889434,
-                        "bbcpFileApiPath": "/google_built/overlay/latest/busytown/google3/wireless/android/launchcontrol/config/branch_config.asciipb",
-                        "branchConfigPath": "google3/wireless/android/launchcontrol/config/branch_config.asciipb"
-                    },
-                    "rbeSupported": true,
-                    "releaseBranch": true,
-                    "target": "llvm_darwin_mac"
-                }
-            }
-        },
-        "workerId": "buildassembler_buildnotifier_workers"
+        "workExecutorType": "submittedBuild"
     }
 }
