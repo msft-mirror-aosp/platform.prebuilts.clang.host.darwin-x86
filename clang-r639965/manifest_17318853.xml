@@ -9,7 +9,7 @@
 
   <project path="toolchain/llvm-project" name="toolchain/llvm-project" revision="33d08a730a5118d7de26914a36f6eb56f5d957b8" upstream="llvm-r639965-release" />
 
-  <project path="toolchain/llvm_android" name="toolchain/llvm_android" revision="11dec1bed4213d356a43889d281eb7a9f6df3dbb" upstream="llvm-r639965-release" />
+  <project path="toolchain/llvm_android" name="toolchain/llvm_android" revision="ace8c3c3dd477a93be64b89f722db28aeb81c9a0" upstream="llvm-r639965-release" />
 
   <project path="toolchain/common" name="toolchain/common" revision="0bce8b062126242872e9f3fc66760d3f76773c49" upstream="llvm-r639965-release" />
 
@@ -27,7 +27,7 @@
 
   <project path="prebuilts/cmake/linux-x86" name="platform/prebuilts/cmake/linux-x86" clone-depth="1" revision="3dfd2881b310f9fca37327eccf47660b0712c2cc" upstream="llvm-r639965-release" />
 
-  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="2ac40160e3246d7cb49a7616688c7e39b13b764d" upstream="llvm-r639965-release" />
+  <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="b23d24a7ab3635aa25fe129a65cda58df6082e8e" upstream="llvm-r639965-release" />
 
   <project path="prebuilts/ninja/darwin-x86" name="platform/prebuilts/ninja/darwin-x86" clone-depth="1" revision="af000e92b9b3bdac34d4864e16af790220f7a25e" upstream="llvm-r639965-release" />
 
@@ -65,7 +65,7 @@
 
   <project path="prebuilts/clang/host/darwin-x86" name="platform/prebuilts/clang/host/darwin-x86" clone-depth="1" revision="0d224c7e24a75d61498f18539cb3bf49593254f2" upstream="llvm-r639965-release" />
 
-  <project path="prebuilts/clang/host/linux-arm64" name="platform/prebuilts/clang/host/linux-arm64" clone-depth="1" revision="a0de3c87742a201c611b268af2534a640988d2d0" upstream="llvm-r639965-release" />
+  <project path="prebuilts/clang/host/linux-arm64" name="platform/prebuilts/clang/host/linux-arm64" clone-depth="1" revision="873f8b442940a58a9bb29a13a806e2eb83de712f" upstream="llvm-r639965-release" />
 
   <project path="prebuilts/clang/host/linux-x86" name="platform/prebuilts/clang/host/linux-x86" clone-depth="1" revision="7daac48b505331bd036ccb36f84fafb418f3b5ec" upstream="llvm-r639965-release" />
 
